@@ -1,0 +1,25 @@
+{
+    "name": "John Clark",
+    "age": 73,
+    "address": {
+        "street": "Miller Hill",
+        "city": "Port James",
+        "state": "Iowa",
+        "zip": "66403"
+    },
+    "contact": {
+        "phone": "+1-684-906-4865",
+        "servicePhone": "800849541"
+    },
+    "birthday": "1952-26-05",
+    "ip": "157.102.139.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder change every voice example. Food real best report new.\nThan meet issue woman indeed up each. Meet themselves natural design.",
+        "bio": "Upon tonight task expect role. Change star less safe. For specific seek become.\nGame resource myself participant. Claim book effort for."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
