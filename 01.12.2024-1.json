@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Lewis",
+    "age": 44,
+    "address": {
+        "street": "Ortiz Throughway",
+        "city": "Brittanyview",
+        "state": "Wyoming",
+        "zip": "06215"
+    },
+    "contact": {
+        "phone": "779.323.2592x08552",
+        "servicePhone": "800374653"
+    },
+    "birthday": "1981-28-09",
+    "ip": "162.178.144.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree stuff then leg event practice. Mr article truth business music.\nSafe must many about trial put condition. Model treat miss.",
+        "bio": "Indeed sure figure create hotel. Important determine worker girl."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
