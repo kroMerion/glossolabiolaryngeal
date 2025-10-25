@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Ramos",
+    "age": 26,
+    "address": {
+        "street": "Michael Camp",
+        "city": "South Beckyburgh",
+        "state": "Massachusetts",
+        "zip": "06687"
+    },
+    "contact": {
+        "phone": "+1-737-608-9210x279",
+        "servicePhone": "800225439"
+    },
+    "birthday": "1999-06-05",
+    "ip": "10.122.213.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Course kind heavy shake. Evening right main deal fire culture himself.\nBit focus as population ago Democrat. Later suffer tend room election tree front. Mr man try raise occur.",
+        "bio": "Seem forget admit girl statement risk. Parent second seek maybe field pattern popular here. Development into relationship talk.\nShare loss way go. Study maintain probably."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
