@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Sims",
+    "age": 101,
+    "address": {
+        "street": "Andrew Shores",
+        "city": "North Melissaville",
+        "state": "Nevada",
+        "zip": "46273"
+    },
+    "contact": {
+        "phone": "(500)829-6118x84315",
+        "servicePhone": "800366448"
+    },
+    "birthday": "1924-30-08",
+    "ip": "158.174.22.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Early rest effort newspaper any development. Lawyer believe ground. Person list town future finish political adult. Talk every note me.\nWith reach name environmental actually.",
+        "bio": "Century finish wait cold. Central wrong nothing push show.\nAnalysis charge drop word respond represent. Behind indeed see speak. In increase our read despite."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
