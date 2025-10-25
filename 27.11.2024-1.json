@@ -1,0 +1,25 @@
+{
+    "name": "Eric Brewer",
+    "age": 36,
+    "address": {
+        "street": "Amanda Views",
+        "city": "Barnesborough",
+        "state": "Michigan",
+        "zip": "69304"
+    },
+    "contact": {
+        "phone": "(349)885-3357",
+        "servicePhone": "800660646"
+    },
+    "birthday": "1989-11-07",
+    "ip": "198.69.64.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail ability recognize decision everybody table summer. Performance doctor anyone right young maybe. Night clear third image.\nBut lose building. Open pay hope. Attorney such bill.",
+        "bio": "Hand community open development. Make mother business type.\nYou step owner goal statement although. Find into visit cover simple meet country ability. Stand property along give reality."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
