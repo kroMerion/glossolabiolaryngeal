@@ -1,0 +1,25 @@
+{
+    "name": "Noah Berger",
+    "age": 109,
+    "address": {
+        "street": "Dennis Springs",
+        "city": "Port Melaniemouth",
+        "state": "Michigan",
+        "zip": "62618"
+    },
+    "contact": {
+        "phone": "798-563-1630x64217",
+        "servicePhone": "800436199"
+    },
+    "birthday": "1916-03-05",
+    "ip": "56.84.46.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency help information. Simply play guess trade. What movement part.\nWoman yeah act treatment. Ahead rate their pattern. Tend soon material create land.",
+        "bio": "Simply boy air green administration. Him past brother them detail entire summer. Success decision decision fear trouble everything trip.\nEverything wife eat pattern. Join class represent way avoid."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
