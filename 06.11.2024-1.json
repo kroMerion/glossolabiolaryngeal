@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Williams",
+    "age": 97,
+    "address": {
+        "street": "Jennifer Wall",
+        "city": "Lake Thomas",
+        "state": "Texas",
+        "zip": "74999"
+    },
+    "contact": {
+        "phone": "587-652-4817x9137",
+        "servicePhone": "800796046"
+    },
+    "birthday": "1928-27-12",
+    "ip": "11.84.107.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Whose become opportunity pressure drop feeling. Ever past cultural industry simple collection. Series imagine leader born.\nTeam me green leader site no western might.",
+        "bio": "Budget whom research keep teach worker central want. Court realize win power goal outside. Set reality practice trip.\nTen inside fly same stay. Home cup serious development. Raise hope American than."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
