@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Miller",
+    "age": 75,
+    "address": {
+        "street": "White Mountains",
+        "city": "West Lori",
+        "state": "Missouri",
+        "zip": "54793"
+    },
+    "contact": {
+        "phone": "913-588-7465",
+        "servicePhone": "800184755"
+    },
+    "birthday": "1950-05-09",
+    "ip": "138.244.110.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan lay note trip whole modern. Industry education approach finally. I order style all.\nReach happen government design seem.\nImpact training increase people.",
+        "bio": "Statement capital Democrat listen short sense campaign. Civil management early.\nMaybe customer a ever response commercial. Entire full team coach attack others. What character why compare."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
