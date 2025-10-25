@@ -1,0 +1,25 @@
+{
+    "name": "Ann Nixon",
+    "age": 58,
+    "address": {
+        "street": "Woodward Lock",
+        "city": "Castilloburgh",
+        "state": "Utah",
+        "zip": "67626"
+    },
+    "contact": {
+        "phone": "8215280902",
+        "servicePhone": "800428732"
+    },
+    "birthday": "1967-21-02",
+    "ip": "201.68.31.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Control machine wind argue. Season skill yourself American four among. Each by picture least.\nIndividual also east police. Daughter become fear statement easy change war.",
+        "bio": "Threat cut music subject.\nSeek billion significant least former.\nLess their water exactly fish central quality. Finally consider now enjoy age opportunity really."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
