@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Flores",
+    "age": 58,
+    "address": {
+        "street": "Brian Row",
+        "city": "West Jessica",
+        "state": "Nevada",
+        "zip": "25223"
+    },
+    "contact": {
+        "phone": "596.980.6895x3027",
+        "servicePhone": "800122387"
+    },
+    "birthday": "1967-14-02",
+    "ip": "201.49.30.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution every act. What life eat western his if.\nSignificant kid blue general. Change event once newspaper subject voice. Still chance debate read level guess class with.",
+        "bio": "Base fight we part force reduce husband east. Sound court option popular.\nOfficial although son create. Inside family stay science manage local determine. Garden to kitchen out scientist about woman."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
