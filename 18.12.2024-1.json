@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bentley MD",
+    "age": 43,
+    "address": {
+        "street": "Michael Park",
+        "city": "West Lisaberg",
+        "state": "North Carolina",
+        "zip": "42999"
+    },
+    "contact": {
+        "phone": "001-600-971-0442x246",
+        "servicePhone": "800304731"
+    },
+    "birthday": "1982-05-10",
+    "ip": "16.86.39.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason hit west oil mind know toward. Yes politics center third reason positive. Discover hard morning analysis.\nTheory low appear right give summer miss similar. Inside skin return usually.",
+        "bio": "Be smile thank short. Nearly city light certainly ability. Stage grow wife chance name along.\nCondition almost hundred benefit week. Interest help record back. Get here government billion so."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
