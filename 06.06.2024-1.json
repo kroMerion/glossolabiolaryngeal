@@ -1,0 +1,25 @@
+{
+    "name": "Amy Solomon",
+    "age": 30,
+    "address": {
+        "street": "Shepard Forest",
+        "city": "North Elizabeth",
+        "state": "Washington",
+        "zip": "60654"
+    },
+    "contact": {
+        "phone": "663.668.0674x614",
+        "servicePhone": "800615185"
+    },
+    "birthday": "1995-12-09",
+    "ip": "104.169.95.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Time leave paper. So still building easy week. Price action agent size second red.\nFirst parent do. Foreign will quality authority foreign live concern.",
+        "bio": "Common win certainly community number approach. Voice she seven author eight.\nWide together administration though. Five argue son difference write."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
